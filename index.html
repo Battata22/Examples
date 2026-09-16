@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dexter Lab · Páginas web y asistentes de WhatsApp</title>
+<meta name="description" content="Dexter Lab — páginas web, asistentes de WhatsApp y reparación de PC y consolas en CABA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@700;900&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{--tinta:#0C0F14;--tinta2:#141922;--panel:#1A212C;--lima:#7BE84F;--cian:#4FD8E8;
+  --ambar:#FFC145;--hueso:#F4F1E9;--gris:#8FA0B4;--linea:#26303D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tinta);color:var(--hueso);font-family:'IBM Plex Sans',system-ui,sans-serif;
+  font-size:16px;line-height:1.62;font-weight:300;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.d{font-family:Chivo,system-ui,sans-serif;font-weight:900;letter-spacing:-.03em;line-height:1;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:20px}
+.rej{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(var(--linea) 1px,transparent 1px),linear-gradient(90deg,var(--linea) 1px,transparent 1px);
+  background-size:54px 54px;opacity:.28}
+.z{position:relative;z-index:1}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:26px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:14px}
+.ico{width:46px;height:46px;background:var(--lima);border-radius:13px;display:grid;place-items:center;flex:none}
+.ico svg{width:29px;color:#0C0F14;display:block}
+.marca .n{font-family:Chivo;font-weight:900;font-size:22px;letter-spacing:-.02em;text-transform:uppercase}
+.marca .n i{font-style:normal;color:var(--lima)}
+.marca .s{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.17em;color:var(--gris);text-transform:uppercase}
+.ig{font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--gris);letter-spacing:.04em}
+
+.hero{padding-block:56px 60px;position:relative}
+.hero::before{content:"";position:absolute;inset:-30px 0 auto;height:380px;z-index:-1;
+  background:radial-gradient(56% 66% at 74% 30%,rgba(123,232,79,.16),transparent 68%),
+             radial-gradient(46% 58% at 20% 62%,rgba(79,216,232,.13),transparent 70%)}
+.kick{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12px;letter-spacing:.26em;color:var(--lima);text-transform:uppercase}
+h1{font-size:clamp(38px,6.6vw,74px);margin-top:18px;max-width:15ch;line-height:.98}
+h1 em{font-style:normal;color:var(--lima)}
+.bajada{font-size:19px;color:#C3CEDA;max-width:52ch;margin-top:22px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 28px;border-radius:999px;font-family:Chivo;
+  font-weight:700;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid transparent}
+.btn1{background:var(--lima);color:#0C0F14}
+.btn2{border-color:var(--linea);color:var(--hueso)}
+
+.sec{padding-block:52px;border-top:1px solid var(--linea)}
+.et{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12px;letter-spacing:.26em;color:var(--cian);text-transform:uppercase}
+.sec h2{font-size:clamp(25px,4vw,36px);margin-top:12px}
+.sub{color:var(--gris);font-size:17px;margin-top:12px;max-width:58ch}
+
+.aviso{margin-top:26px;background:rgba(255,193,69,.08);border-left:5px solid var(--ambar);
+  border-radius:0 14px 14px 0;padding:20px 24px;font-size:15.5px;color:#DDE4EB}
+.aviso b{color:var(--ambar);font-weight:600}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--tinta2);border:1px solid var(--linea);border-radius:18px;padding:26px;
+  display:flex;flex-direction:column;gap:9px;transition:border-color .18s,transform .18s}
+.card:hover,.card:focus-visible{border-color:var(--lima);transform:translateY(-2px)}
+.card:focus-visible{outline:2px solid var(--lima);outline-offset:3px}
+.card .r{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.15em;color:var(--cian);text-transform:uppercase}
+.card h3{font-size:21px;letter-spacing:-.02em}
+.card .dir{font-size:14.5px;color:var(--gris);line-height:1.45}
+.card .pie{margin-top:12px;padding-top:14px;border-top:1px solid var(--linea);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13.5px;color:var(--gris)}
+.card .ver{font-family:Chivo;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lima)}
+
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.col{background:var(--panel);border:1px solid var(--linea);border-radius:18px;padding:28px}
+.col h3{font-size:24px;color:var(--lima);margin-bottom:12px}
+.col.b h3{color:var(--cian)}
+.col p{font-size:16px;color:#CCD6DF}
+
+footer{border-top:1px solid var(--linea);padding-block:32px 48px;font-size:14.5px;color:var(--gris)}
+footer a{color:var(--lima)}
+@media (max-width:720px){.dos{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="rej"></div>
+<div class="wrap z">
+
+<header>
+  <div class="marca">
+    <div class="ico"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="M40 78 L34 22 L82 52 Q100 47 118 52 L166 22 L160 78 Q176 106 176 126 Q176 172 100 172 Q24 172 24 126 Q24 106 40 78 Z" fill="currentColor"/></svg></div>
+    <div><div class="n">Dexter <i>Lab</i></div><div class="s">CABA · Argentina</div></div>
+  </div>
+  <div class="ig">@dexterlabrepairs</div>
+</header>
+
+<section class="hero">
+  <div class="kick">Páginas web · Asistentes de WhatsApp</div>
+  <h1>Tu negocio existe. <em>En Google, no.</em></h1>
+  <p class="bajada">Hacemos la página que te falta y el asistente de WhatsApp que contesta cuando vos no podés. Para veterinarias, talleres, estudios y todo negocio de barrio que hoy vive en una bio de Instagram.</p>
+  <div class="ctas">
+    <a class="btn btn1" href="#demos">Ver demos</a>
+    <a class="btn btn2" href="https://www.instagram.com/dexterlabrepairs/">Instagram</a>
+  </div>
+</section>
+
+<section class="sec" id="demos">
+  <div class="et">Maquetas</div>
+  <h2>Cinco negocios reales</h2>
+  <p class="sub">Antes de proponerle nada a alguien, le armamos la página con sus datos reales para que vea cómo quedaría. Estas son cinco de esas maquetas.</p>
+
+  <div class="aviso">
+    <b>Importante.</b> Ninguna de estas páginas pertenece al negocio que muestra, ni está autorizada por él, ni toma turnos, pagos ni consultas. Son propuestas de diseño hechas por Dexter Lab con datos públicos de Google Maps e Instagram. Cada página lo aclara arriba de todo.
+  </div>
+
+  <div class="grid">
+    <a class="card" href="kimey/"><div class="r">Veterinaria</div><h3>Veterinaria Kimey</h3><div class="dir">Av. Díaz Vélez 5342, Caballito</div><div class="pie"><span>4,7 · 418 reseñas</span><span class="ver">Ver →</span></div></a>
+    <a class="card" href="peludog/"><div class="r">Peluquería canina</div><h3>Peludog Caballito</h3><div class="dir">Yerbal 1077, Caballito</div><div class="pie"><span>4,9 · 154 reseñas</span><span class="ver">Ver →</span></div></a>
+    <a class="card" href="dcm/"><div class="r">Pet shop · Veterinaria</div><h3>DCM Pet Shop</h3><div class="dir">Av. San Juan 3335 y Av. Corrientes 3848</div><div class="pie"><span>Dos sucursales</span><span class="ver">Ver →</span></div></a>
+    <a class="card" href="capitana/"><div class="r">Spa canino</div><h3>Capitana Dog</h3><div class="dir">Pasaje Chirimay 6, CABA</div><div class="pie"><span>4,6 · 488 reseñas</span><span class="ver">Ver →</span></div></a>
+    <a class="card" href="hottest/"><div class="r">Pilates · Yoga</div><h3>Hottest Studio</h3><div class="dir">Hidalgo 881, Caballito</div><div class="pie"><span>4,9 · 60 reseñas</span><span class="ver">Ver →</span></div></a>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="et">Qué hacemos</div>
+  <h2>Dos cosas, mismo laboratorio</h2>
+  <div class="dos">
+    <div class="col"><h3>Arreglamos</h3><p>PC, notebooks y consolas. Limpieza, pasta térmica, upgrades y armado. Diagnóstico y presupuesto sin cargo, retiro a domicilio en toda la Ciudad.</p></div>
+    <div class="col b"><h3>Construimos</h3><p>Páginas web propias y asistentes de WhatsApp que responden horarios, precios y turnos. El dominio y el servidor quedan a tu nombre, no alquilados.</p></div>
+  </div>
+</section>
+
+<footer>
+  Dexter Lab · CABA · <a href="https://www.instagram.com/dexterlabrepairs/">@dexterlabrepairs</a><br>
+  Las maquetas de esta página son propuestas de diseño y no pertenecen a los negocios que representan.
+</footer>
+
+</div>
+</body>
+</html>
