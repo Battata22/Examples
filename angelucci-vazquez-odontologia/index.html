@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Angelucci Vazquez Odontología · maqueta</title>
+<meta name="claude:search" content="Maqueta de página web para un consultorio odontológico. Muestra tratamientos como implantes, carillas y ortodoncia, horarios, dirección y un asistente de WhatsApp de ejemplo. Diseño azul profundo y blanco, sobrio.">
+<meta name="description" content="Maqueta de demostración hecha por Dexterlab. No es el sitio web de Angelucci Vazquez Odontología.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: cercano, de barrio, claro
+   IDEA: la vidriera del local llevada al celular
+   PICTURE: lugar para la foto real del frente o del equipo
+   COLOUR and TYPE: colores propios por rubro, tipografía de cartel
+   LAYOUT: portada, servicios, datos, asistente, pie */
+:root{color-scheme:light dark;--prim:#1D4E89;--hondo:#12325A;--acento:#5BC0EB;--pal:#E8F0FA;--fondo:#FBFCFE;--tinta:#102136;--suave:#4A5A70;--linea:#DCE5F0;--cta:#1F9D55;--papel:#fff;--sobre:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fondo:#0A111C;--papel:#111C2C;--tinta:#E9F0FA;--suave:#A9B8CC;--linea:#22324A;--pal:#16243A;--prim:#7FB2F0;--hondo:#14294A;}}
+:root[data-theme="dark"]{--fondo:#0A111C;--papel:#111C2C;--tinta:#E9F0FA;--suave:#A9B8CC;--linea:#22324A;--pal:#16243A;--prim:#7FB2F0;--hondo:#14294A;}
+:root[data-theme="light"]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;text-wrap:balance;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.aviso{position:sticky;top:0;z-index:99;background:#1B1420;color:#FFD97A;border-bottom:2px solid #FFD97A;padding:10px 16px;display:flex;gap:8px 14px;flex-wrap:wrap;align-items:baseline;font-size:13px}
+.aviso b{letter-spacing:.1em;font-size:11px;font-weight:800;background:#FFD97A;color:#1B1420;padding:3px 8px;border-radius:3px}
+.aviso span{color:#F0E4C8}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px}
+.sello{width:46px;height:46px;border-radius:12px;background:var(--prim);display:grid;place-items:center;flex:none}
+.sello svg{width:26px;height:26px}
+.marca .n{font-family:Manrope;font-weight:700;font-size:19px;line-height:1.1}
+.marca .r{font-size:13px;color:var(--suave)}
+.menu{display:flex;gap:20px;font-size:14.5px;color:var(--suave);font-weight:500;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding-block:40px 52px}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:700;line-height:1.06}
+.bajada{font-size:18px;color:var(--suave);max-width:46ch;margin-top:16px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;border:1.5px solid transparent}
+.btn-1{background:var(--cta);color:#fff}
+.btn-2{border-color:var(--linea);color:var(--tinta)}
+.estrella{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:14px;color:var(--suave)}
+.estrella b{color:var(--tinta);font-size:16px}
+.foto{aspect-ratio:4/5;border-radius:18px;border:1.5px dashed var(--prim);background:var(--pal);display:grid;place-content:center;text-align:center;padding:24px;gap:8px}
+.foto .t{font-family:Manrope;font-weight:700;color:var(--prim);font-size:18px}
+.foto .s{font-size:14px;color:var(--suave);max-width:26ch}
+.sec{padding-block:44px;border-top:1px solid var(--linea)}
+.eyebrow{font-size:14px;color:var(--prim);font-weight:700}
+.sec h2{font-size:clamp(25px,3.4vw,34px);font-weight:700;margin-top:8px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.serv{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+.serv .ic{width:34px;height:34px;color:var(--prim)}
+.serv h3{font-size:17.5px;font-weight:700}
+.serv p{margin:0;font-size:14.5px;color:var(--suave);line-height:1.5}
+.nota{font-size:13.5px;color:var(--suave);margin-top:14px}
+.datos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--linea);border-radius:16px;overflow:hidden;margin-top:26px;background:var(--papel)}
+.dato{padding:22px 24px;border-bottom:1px solid var(--linea)}
+.dato:nth-child(odd){border-right:1px solid var(--linea)}
+.dato:nth-last-child(-n+2){border-bottom:0}
+.dato .k{font-size:13px;color:var(--suave);font-weight:700}
+.dato .v{font-family:Manrope;font-size:20px;font-weight:700;margin-top:6px;line-height:1.35}
+.dato .x{font-size:14px;color:var(--suave);margin-top:4px}
+.bot{background:var(--hondo);color:var(--sobre);border-radius:20px;padding:34px;margin-top:26px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}
+.bot h3{font-size:24px;font-weight:700}
+.bot p{margin:10px 0 0;font-size:15.5px;opacity:.88;max-width:52ch}
+.burbujas{display:flex;flex-direction:column;gap:9px;min-width:230px}
+.bu{background:rgba(255,255,255,.14);border-radius:13px 13px 13px 4px;padding:10px 14px;font-size:14px}
+.bu.mia{background:var(--cta);color:#fff;border-radius:13px 13px 4px 13px;align-self:flex-end}
+footer{border-top:1px solid var(--linea);margin-top:16px;padding-block:30px 40px;font-size:14px;color:var(--suave)}
+.pie-aviso{background:var(--pal);border:1px solid var(--linea);border-radius:12px;padding:18px 20px;margin-bottom:22px}
+.pie-aviso b{color:var(--tinta)}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:26px}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.bot{grid-template-columns:1fr}.foto{aspect-ratio:16/10;order:-1}}
+@media (max-width:560px){.grid4,.datos{grid-template-columns:1fr}.dato{border-right:0!important;border-bottom:1px solid var(--linea)!important}.dato:last-child{border-bottom:0!important}.burbujas{min-width:0}}
+</style>
+</head>
+<body>
+<div class="aviso"><b>MAQUETA</b><span>Esta <strong>no</strong> es la web de Angelucci Vazquez Odontología. Es una propuesta de diseño hecha por Dexterlab, sin relación con el negocio. No tomamos turnos ni vendemos nada desde acá.</span></div>
+<div class="wrap">
+  <div class="nav">
+    <div class="marca">
+      <div class="sello"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2 0-4 2-4 5 0 4 2 5 2.5 9 .3 2.5 1 4 2.2 4 1.6 0 1.6-5 4.3-5s2.7 5 4.3 5c1.2 0 1.9-1.5 2.2-4 .5-4 2.5-5 2.5-9 0-3-2-5-4-5-2 0-3 1-5 1s-3-1-5-1z"/></svg></div>
+      <div><div class="n">Angelucci Vazquez Odontología</div><div class="r">Odontología estética · Núñez</div></div>
+    </div>
+    <nav class="menu"><span>Tratamientos</span><span>El consultorio</span><span>Horarios</span><span>Turnos</span></nav>
+  </div>
+  <section class="hero">
+    <div>
+      <h1>Implantes, carillas y ortodoncia, con turno por WhatsApp.</h1>
+      <p class="bajada">Comodoro Martín Rivadavia 1681, Núñez. De lunes a viernes de 9 a 19. Consultá tu caso por WhatsApp y te damos el primer turno disponible.</p>
+      <div class="ctas"><a class="btn btn-1" href="#">Consultar por WhatsApp</a><a class="btn btn-2" href="#">Ver tratamientos</a></div>
+      <div class="estrella"><svg width="18" height="18" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.6.8-4.9 4.6 1.3 6.6L12 17l-5.9 3.3 1.3-6.6L2.5 9.1l6.6-.8z"/></svg><span><b>5,0</b> sobre 78 reseñas en Google</span></div>
+    </div>
+    <div class="foto"><div class="t">Acá va una foto suya</div><div class="s">El consultorio o un antes y después de carillas, con permiso del paciente.</div></div>
+  </section>
+  <section class="sec">
+    <div class="eyebrow">Tratamientos</div>
+    <h2>Lo que más nos consultan</h2>
+    <div class="grid4"><div class="serv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2 0-4 2-4 5 0 4 2 5 2.5 9 .3 2.5 1 4 2.2 4 1.6 0 1.6-5 4.3-5s2.7 5 4.3 5c1.2 0 1.9-1.5 2.2-4 .5-4 2.5-5 2.5-9 0-3-2-5-4-5-2 0-3 1-5 1s-3-1-5-1z"/></svg><h3>Implantes</h3><p>Evaluación, planificación y colocación, con seguimiento en cada control.</p></div><div class="serv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg><h3>Carillas</h3><p>Carillas de porcelana con escaneo digital, para cambiar la sonrisa sin vueltas.</p></div><div class="serv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16M8 6v4M12 6v4M16 6v4M8 14v4M12 14v4M16 14v4"/></svg><h3>Ortodoncia</h3><p>Brackets o alineadores, según lo que mejor se adapte a cada caso.</p></div><div class="serv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v7M8 10h8l-1 11h-2l-1-6-1 6H9z"/></svg><h3>Tratamiento de conducto</h3><p>Endodoncia con calma y sin apuro, para los que le tienen miedo al dentista.</p></div></div>
+    <p class="nota">Los tratamientos y textos son un ejemplo: los revisamos con ustedes antes de publicar nada.</p>
+  </section>
+  <section class="sec">
+    <div class="eyebrow">Dónde y cuándo</div>
+    <h2>Lo que la gente pregunta antes de pedir turno</h2>
+    <div class="datos"><div class="dato"><div class="k">Dirección</div><div class="v">Comodoro M. Rivadavia 1681</div><div class="x">Núñez, C1429 · CABA</div></div><div class="dato"><div class="k">Horario</div><div class="v">Lunes a viernes</div><div class="x">De 9 a 19</div></div><div class="dato"><div class="k">WhatsApp</div><div class="v">011 3409-7083</div><div class="x">El mismo número de turnos</div></div><div class="dato"><div class="k">Cómo llegar</div><div class="v">Mapa con un toque</div><div class="x">Abre Google Maps desde el celular</div></div></div>
+    <div class="bot">
+      <div><h3>Y un asistente de WhatsApp, si lo quieren</h3><p>Contesta lo básico a cualquier hora, como dirección, horarios o qué traer a la primera consulta, y les pasa la conversación cuando alguien pregunta por su caso.</p></div>
+      <div class="burbujas"><div class="bu">Hola, quería consultar por carillas</div><div class="bu mia">¡Hola! Te paso los horarios de la semana para una primera evaluación.</div><div class="bu">El jueves a la tarde me queda bien</div></div>
+    </div>
+  </section>
+  <footer>
+    <div class="pie-aviso"><b>Sobre esta página.</b> Es una maqueta de demostración hecha por Dexterlab para mostrarle a Angelucci Vazquez Odontología cómo podría verse su sitio. No pertenece al negocio, no está autorizada por él y no procesa turnos, pagos ni consultas. Los datos que figuran (dirección, teléfono, horario y puntaje) son públicos y se tomaron de su ficha de Google.</div>
+    Dexterlab · páginas web y asistentes de WhatsApp para negocios de barrio
+  </footer>
+</div>
+</body>
+</html>
